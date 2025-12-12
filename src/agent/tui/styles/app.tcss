@@ -1,0 +1,74 @@
+/* Main application styles for Agent TUI */
+
+/* Screen defaults */
+Screen {
+    background: $background;
+}
+
+/* Header styling */
+Header {
+    background: $primary;
+}
+
+/* Footer styling */
+Footer {
+    background: $surface;
+}
+
+/* Common container styles */
+.container {
+    padding: 1;
+}
+
+/* Button styles */
+Button {
+    margin: 0 1;
+}
+
+Button:focus {
+    text-style: bold;
+}
+
+/* Input styles */
+Input {
+    border: round $primary;
+}
+
+Input:focus {
+    border: round $secondary;
+}
+
+/* DataTable styles */
+DataTable {
+    height: auto;
+    max-height: 100%;
+}
+
+DataTable > .datatable--cursor {
+    background: $primary;
+    color: $text;
+}
+
+/* Label styles */
+Label {
+    padding: 0 1;
+}
+
+/* Static text */
+Static {
+    padding: 0;
+}
+
+/* Markdown content */
+Markdown {
+    padding: 0;
+}
+
+/* Scrollable containers */
+ScrollableContainer {
+    scrollbar-background: $surface;
+    scrollbar-color: $primary;
+    scrollbar-color-hover: $secondary;
+}
+
+/* Message styling is in the widget CSS */
